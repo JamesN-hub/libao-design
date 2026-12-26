@@ -1,0 +1,4 @@
+# Generated maps, HDRI, renders and .blend files (recreated by the scripts in scene/)
+build/
+__pycache__/
+*.pyc
